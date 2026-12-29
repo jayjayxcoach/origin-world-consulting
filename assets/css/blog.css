@@ -83,6 +83,7 @@ body.post-page { background: var(--surface); }
 .howwedo .dots { right: -30px; bottom: -14px; width: 200px; opacity: .25; }
 .howwedo-title { font-family: var(--font-display); font-weight: 700; color: var(--sky); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; margin: 0 0 8px; }
 .post-body .howwedo p { color: #DCE4F7; position: relative; }
+.post-body .howwedo p a { color: #fff; }
 .howwedo .btn { margin-top: 16px; position: relative; }
 .post-body .howwedo a.btn { color: #fff; text-decoration: none; }
 
