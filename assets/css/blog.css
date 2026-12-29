@@ -29,6 +29,7 @@ body.post-page { background: var(--surface); }
 .crumbs span[aria-hidden] { opacity: .5; }
 .post-hero h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.08; max-width: 22ch; text-wrap: balance; }
 .post-lead { font-size: clamp(1.05rem, 1.5vw, 1.18rem); color: #C9D4EE; margin-top: 20px; max-width: 64ch; }
+.post-lead mark { background: var(--sky); color: var(--ink-950); font-weight: 600; border-radius: 5px; padding: .08em .32em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 .byline { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line-dark); }
 .byline-people { display: flex; align-items: center; }
